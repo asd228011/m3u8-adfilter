@@ -1,0 +1,7 @@
+﻿# 生成物 / 本地配置
+*.log
+history.json
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
